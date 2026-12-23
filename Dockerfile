@@ -8,7 +8,7 @@
 # This includes the TSL module needed for compression,
 # continuous aggregates, and other licensed features.
 
-ARG BASE=ghcr.io/cloudnative-pg/postgresql:18-minimal-trixie@sha256:538f1b327b8dc7621a94aac79c9c3e5c50dfa29115a6c291e19372a5b876f415
+ARG BASE=ghcr.io/cloudnative-pg/postgresql:19-minimal-trixie@sha256:fadec19fa20bff42f0bdeeb340b990b1f82fcd15510b8dcc942f9f362a893206
 FROM $BASE AS builder
 
 ARG PG_MAJOR=18
